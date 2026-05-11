@@ -2,8 +2,12 @@
   width: fit-content;
 }
 
-.backgroundOrange:hover, .month{
+.backgroundOrange:hover, .month, .selected{
   background-color: orange;
+}
+
+.selected {
+  border-radius: 50%;
 }
 
 .month {
@@ -24,6 +28,7 @@
 .days div{
   border: solid 1px grey;
   margin: 3px;
+  transition: all 1s;
 }
 
 .month, .grid-7 div, .days div{
